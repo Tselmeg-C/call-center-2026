@@ -21,9 +21,9 @@
     "test:pinned-actions": "sh .github/workflows/test-pinned-actions.sh"
   },
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
-    "railway": "^3.11.0",
-    "tsx": "^4.23.15",
+    "@playwright/test": "^1.66.0",
+    "railway": "^3.23.1",
+    "tsx": "^4.23.16",
     "typescript": "5.9.3"
   }
 }
